@@ -1,0 +1,27 @@
+{
+  "name": "poke",
+  "version": "1.0.0",
+  "description": "Active vulnerability scanner + static code auditor for developers",
+  "main": "dist/index.js",
+  "bin": {
+    "poke": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["security", "vulnerability", "scanner", "audit", "localhost"],
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "node-fetch": "^3.3.2",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
